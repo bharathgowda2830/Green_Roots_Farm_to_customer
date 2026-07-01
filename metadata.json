@@ -1,0 +1,6 @@
+{
+  "name": "KrishiBazaar",
+  "description": "A comprehensive Farm-to-Customer Marketplace supporting multi-role dashboards and 10 Indian languages.",
+  "requestFramePermissions": ["geolocation", "microphone"],
+  "majorCapabilities": []
+}
